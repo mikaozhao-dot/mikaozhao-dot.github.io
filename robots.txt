@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mikaozhao-dot.github.io/hardfence/sitemap.xml
